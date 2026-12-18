@@ -79,17 +79,18 @@ nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px s
 .hero .ctas{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
 .hero .quick{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-weight:600;font-size:.95rem}
 .hero .quick a{border-bottom:2px solid var(--yellow)}
-.art{position:relative;aspect-ratio:1/1;width:100%;max-width:500px;justify-self:end}
+.art{position:relative;width:100%;max-width:500px;justify-self:end}
+.stage{position:relative;aspect-ratio:1/1;width:100%}
 .art svg{width:100%;height:100%;display:block}
 .art .float{animation:float 6s ease-in-out infinite;transform-origin:center}
 .art .float2{animation:float 7s ease-in-out infinite reverse}
 @keyframes float{50%{transform:translateY(-12px)}}
 .portrait{position:absolute;left:14%;top:4%;width:62%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border:5px solid var(--black);box-shadow:12px 12px 0 var(--black);background:var(--white)}
-.idcard{position:absolute;left:-30px;bottom:6%;background:var(--white);color:var(--black);border:3px solid var(--black);box-shadow:8px 8px 0 var(--black);padding:18px 20px;width:min(300px,80%)}
+.idcard{position:absolute;left:-30px;bottom:-6%;background:var(--white);color:var(--black);border:3px solid var(--black);box-shadow:8px 8px 0 var(--black);padding:18px 20px;width:min(300px,80%)}
 .idcard b{display:block;font:800 1.1rem Archivo,sans-serif}
 .idcard span{font-size:.86rem;display:block}
 .idcard .row{display:flex;justify-content:space-between;gap:10px;border-top:2px solid var(--black);margin-top:10px;padding-top:8px;font-size:.84rem;font-weight:600}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:50px}.art{justify-self:center;max-width:420px}.idcard{left:0}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:50px}.art{justify-self:center;max-width:420px}.idcard{position:relative;left:auto;bottom:auto;width:100%;margin-top:28px}}
 </style>
 <header class="hero" id="top">
   <div class="wrap">
@@ -107,6 +108,7 @@ nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px s
       </div>
     </div>
     <div class="art rv">
+      <div class="stage">
       <svg viewBox="0 0 500 500" aria-hidden="true">
         <rect x="0" y="0" width="500" height="500" fill="#1338be"/>
         <g class="float"><circle cx="300" cy="170" r="140" fill="#ffcc00" stroke="#0a0a0a" stroke-width="6"/></g>
@@ -118,6 +120,7 @@ nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px s
         <g fill="#0a0a0a"><circle cx="170" cy="350" r="9"/><circle cx="290" cy="290" r="9"/><circle cx="430" cy="230" r="9"/></g>
       </svg>
       <img class="portrait" src="photo.jpg" alt="Ali Onuche John" width="800" height="1000" fetchpriority="high">
+      </div>
       <div class="idcard">
         <b>Ali Onuche John</b>
         <span>AI · Data · Digital Governance</span>
