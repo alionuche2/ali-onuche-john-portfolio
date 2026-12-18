@@ -84,6 +84,7 @@ nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px s
 .art .float{animation:float 6s ease-in-out infinite;transform-origin:center}
 .art .float2{animation:float 7s ease-in-out infinite reverse}
 @keyframes float{50%{transform:translateY(-12px)}}
+.portrait{position:absolute;left:14%;top:4%;width:62%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border:5px solid var(--black);box-shadow:12px 12px 0 var(--black);background:var(--white)}
 .idcard{position:absolute;left:-30px;bottom:6%;background:var(--white);color:var(--black);border:3px solid var(--black);box-shadow:8px 8px 0 var(--black);padding:18px 20px;width:min(300px,80%)}
 .idcard b{display:block;font:800 1.1rem Archivo,sans-serif}
 .idcard span{font-size:.86rem;display:block}
@@ -116,6 +117,7 @@ nav{position:sticky;top:0;z-index:50;background:var(--white);border-bottom:3px s
         </g>
         <g fill="#0a0a0a"><circle cx="170" cy="350" r="9"/><circle cx="290" cy="290" r="9"/><circle cx="430" cy="230" r="9"/></g>
       </svg>
+      <img class="portrait" src="photo.jpg" alt="Ali Onuche John" width="800" height="1000" fetchpriority="high">
       <div class="idcard">
         <b>Ali Onuche John</b>
         <span>AI · Data · Digital Governance</span>
